@@ -16,7 +16,11 @@ Abre la simulación en el navegador: https://inematds.github.io/astra63-criativi
 
 La interfaz del kit está en portugués, incluidos los botones y las opciones.
 
-<!-- VIDEO: astra63-criatividade -->
+## 🎬 Video
+
+[![20 pedidos parados en 10 minutos. ¿Por qué? (36 s, voz en portugués)](videos/astra63-2s.jpg)](https://inematds.github.io/astra63-criatividade/videos/)
+
+**[20 pedidos parados en 10 minutos. ¿Por qué? (36 s, voz en portugués)](https://inematds.github.io/astra63-criatividade/videos/)**
 
 ## Empieza pegando esta instrucción en tu IA
 

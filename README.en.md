@@ -16,7 +16,11 @@ Open the simulation in your browser at https://inematds.github.io/astra63-criati
 
 The simulation’s buttons and options are in Portuguese.
 
-<!-- VIDEO: astra63-criatividade -->
+## 🎬 Video
+
+[![20 orders stuck in 10 minutes. Why? (36 s, spoken in Portuguese)](videos/astra63-2s.jpg)](https://inematds.github.io/astra63-criatividade/videos/)
+
+**[20 orders stuck in 10 minutes. Why? (36 s, spoken in Portuguese)](https://inematds.github.io/astra63-criatividade/videos/)**
 
 ## Start by pasting this prompt into your AI tool
 

@@ -14,7 +14,11 @@ Guia completo: **https://inematds.github.io/astra63-criatividade/guia/**
 
 Abrir a simulação no navegador: https://inematds.github.io/astra63-criatividade/kit/
 
-<!-- VIDEO: astra63-criatividade -->
+## 🎬 Vídeo
+
+[![20 pedidos parados em 10 minutos. Por quê? (36 s, fala em português)](videos/astra63-2s.jpg)](https://inematds.github.io/astra63-criatividade/videos/)
+
+**[20 pedidos parados em 10 minutos. Por quê? (36 s, fala em português)](https://inematds.github.io/astra63-criatividade/videos/)**
 
 ## Comece colando este pedido na sua IA
 
