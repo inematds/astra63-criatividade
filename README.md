@@ -1,23 +1,78 @@
-# GPT-6.3 Astra · Onde a fila trava?
+# Por que a fila cresce? · Simule antes de ela acontecer
 
-[![Astra](guia/assets/banner.jpg)](https://inematds.github.io/astra63-criatividade/guia/)
+[![Por que a fila cresce? Chegam 6, saem 4: 20 esperando em 10 minutos](guia/assets/banner.jpg)](https://inematds.github.io/astra63-criatividade/guia/)
 
-[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guia](https://inematds.github.io/astra63-criatividade/guia/) · [Construir do zero](PLAYBOOK.md) · [Abrir o kit em português](https://inematds.github.io/astra63-criatividade/kit/)
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Uma esfera representa um pedido. Tente prever quantos ainda estarão esperando depois de dez minutos.
+## O que é
 
-Uma demonstração visual inspirada nas possibilidades criativas do Astra. Cada esfera representa um pedido. Altere as entradas, veja a fila crescer e teste sua previsão.
+Uma simulação simples para quem atende pessoas, pedidos ou mensagens e quer saber quantos vão ficar esperando. Você escolhe quantos chegam e quantos são atendidos por minuto e vê a fila crescer em dez minutos. O material traz também três testes que mostram se a conta de uma simulação fecha e um pedido pronto para a sua IA simular a sua fila. Para usar, basta um navegador; para a sua fila, a IA que você já tem. Faz parte da série do INEMA sobre o GPT-6.3 Astra, a IA da OpenAI.
 
-## O processo, do início ao fim
+## 📖 Guia de uso
 
-1. 🧠 Abra o exemplo no navegador · `kit/index.html`
-2. ⚙️ Confira o resultado esperado · Teste 6 e 4. Depois tente 0 e 12. Nenhuma fila pode ficar negativa.
-3. 🤖 Compare com outra entrada · Simule dez minutos. Chegam seis pedidos por minuto, a capacidade é quatro. Refaça com oito vagas. Mostre entradas, atendidos e saldo a cada minuto e confira se todos os pedidos foram contabilizados.
+Guia completo: **https://inematds.github.io/astra63-criatividade/guia/**
+
+Abrir a simulação no navegador: https://inematds.github.io/astra63-criatividade/kit/
+
+<!-- VIDEO: astra63-criatividade -->
+
+## Comece colando este pedido na sua IA
+
+```text
+Quero simular a fila do meu atendimento e saber se a conta está certa.
+
+1. Pergunte quantos pedidos ou pessoas chegam e quantos eu consigo atender, no mesmo período, e por quanto tempo dura o meu pico. Espere a minha resposta.
+2. Antes de usar os meus números, faça três testes de dez minutos e mostre o resultado de cada um:
+   a) chegam 6 e atendo 4 por minuto: 40 atendidos e 20 na fila;
+   b) chegam 6 e atendo até 8 por minuto: 60 atendidos e 0 na fila;
+   c) chegam 0 e atendo até 12 por minuto: 0 atendidos e 0 na fila.
+   Se algum der diferente, corrija a conta antes de seguir.
+3. Faça a tabela da minha fila, período por período: chegaram, atendidos e quem ficou esperando. A sobra passa para o período seguinte.
+4. Confira no fim se atendidos mais fila é igual ao total que chegou. Mostre a soma.
+5. Diga a partir de quantos atendimentos a fila para de crescer e quantos ficam parados se eu puser gente a mais.
+6. Termine com o que esta conta não considera, como gente chegando em grupo ou desistindo.
+Escreva em linguagem simples.
+```
 
 ## Limites
 
-A câmera gira em torno de uma fila de esferas em três dimensões. Use o controle para mudar o ângulo. A simulação representa conservação de pedidos em lotes, sem gravidade, colisões ou tempo de serviço aleatório. Numa aula, peça uma previsão antes de mostrar o resultado. Para testar aprendizado, mude os números e peça a conta sem a animação.
+- Chega a mesma quantidade em todo minuto. Fila de verdade tem pico, demora e desistência.
+- A simulação aceita de 0 a 12 por minuto e dura dez minutos.
+- O movimento em três dimensões é só visual. Ele não muda a conta.
 
-[OpenAI · GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+---
 
-<!-- VIDEO: astra63-criatividade -->
+## Instalação técnica
+
+Pré-requisitos: um navegador e, para rodar localmente, `git` e Python 3. Não usa chave de API.
+
+```sh
+git clone https://github.com/inematds/astra63-criatividade.git
+cd astra63-criatividade
+python3 -m http.server 8091 --bind 127.0.0.1
+```
+
+Abra http://127.0.0.1:8091/kit/
+
+| Arquivo | O que é |
+|---|---|
+| `kit/index.html` | a simulação: chegadas, atendimento, fila e câmera |
+| `guia/` | esta explicação em três idiomas |
+
+Teste: simule os três casos e compare.
+
+| Chegam | Atende | Esperado em 10 minutos |
+|---|---|---|
+| 6 | 4 | 20 na fila, 40 atendidos |
+| 6 | 8 | 0 na fila, 60 atendidos |
+| 0 | 12 | 0 na fila, 0 atendidos |
+
+## O processo, do início ao fim
+
+1. 🧠 Escolher quantos chegam e quantos são atendidos · `kit/index.html`
+2. ⚙️ Somar a sobra de cada minuto, sem deixar a fila negativa · mesma página
+3. ⚙️ Conferir se atendidos mais fila é igual ao que chegou · tabela de teste acima
+4. 🤖 Simular a sua fila com a sua IA · pedido acima
+5. 🧠 Contar o seu pico de verdade e comparar
+
+Construir do zero: [PLAYBOOK](PLAYBOOK.md) · Sobre o modelo: [anúncio da OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/)
