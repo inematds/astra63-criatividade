@@ -63,9 +63,9 @@ Teste: simule os três casos e compare.
 
 | Chegam | Atende | Esperado em 10 minutos |
 |---|---|---|
-| 6 | 4 | 20 na fila, 40 atendidos |
-| 6 | 8 | 0 na fila, 60 atendidos |
-| 0 | 12 | 0 na fila, 0 atendidos |
+| 6 | 4 | 40 atendidos + 20 na fila |
+| 6 | 8 | 60 atendidos + 0 na fila |
+| 0 | 12 | 0 atendidos + 0 na fila |
 
 ## O processo, do início ao fim
 

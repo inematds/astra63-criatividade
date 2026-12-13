@@ -1,6 +1,16 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GPT-6.3 Astra · ¿Dónde se atasca la cola? | INEMA</title><meta name="description" content="Cada esfera representa una solicitud. Intenta predecir cuántas seguirán esperando después de diez minutos."><meta property="og:image" content="https://inematds.github.io/astra63-criatividade/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/astra63-criatividade/guia/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/astra63-criatividade/guia/en/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/astra63-criatividade/guia/es/">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Por qué crece la fila? Simúlala antes de que se forme</title>
+<meta name="description" content="Llegan 6 pedidos por minuto y atiendes 4. Cambia los números y mira cómo crece la fila. Copia la instrucción para que la IA simule tu fila y verifica la cuenta con tres pruebas. Gratis en inema.club.">
+<meta property="og:title" content="Llegan 6 pedidos y atiendes 4. En 10 minutos, quedan 20 en espera.">
+<meta property="og:description" content="Cambia los números y mira cómo crecería tu fila antes de que se forme. Gratis en inema.club.">
+<meta property="og:image" content="https://inematds.github.io/astra63-criatividade/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/astra63-criatividade/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/astra63-criatividade/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/astra63-criatividade/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -261,45 +271,396 @@
     .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
   }
 
-#verificar{scroll-margin-top:85px}
-#verificar .verificador-campo{display:flex;flex-wrap:wrap;align-items:stretch;gap:12px;margin:8px 0 12px}
-#verificar label{font-weight:600}
-#verificar input{flex:1 1 240px;min-width:0;width:100%;box-sizing:border-box;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--txt);font:inherit}
-#verificar input:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
-#verificar .btn{cursor:pointer}
-#resultado-verificador{margin-top:16px;overflow-wrap:anywhere}
-#resultado-verificador:empty,#resultado-verificador strong:empty,#resultado-verificador p:empty{display:none}
-#resultado-verificador p{white-space:pre-wrap;margin:6px 0 0}
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
 
-body{overflow-wrap:anywhere} .boxgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(254px,100%),1fr));gap:18px;margin:20px 0}.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;min-width:0} .tile p,.tile h3{margin:10px 0}.full{width:100%;display:block;border-radius:16px;margin:20px 0}.exp{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;margin:25px 0}.exp svg{width:100%;background:#16161e;border-radius:18px}.chart{font:800 24px Sora,system-ui;fill:white}.tab{width:100%;table-layout:fixed;border-collapse:collapse;margin:26px 0}.tab :is(th,td){padding:12px 6px;border-bottom:1px solid var(--line);text-align:left;white-space:normal}.topo button{color:var(--txt);font:inherit;background:none;border:0;cursor:pointer}.topo .wrap{flex-wrap:wrap}.hero .marcao .nm{font-size:clamp(24px,3vw,42px)}.serie{display:flex;gap:16px;flex-wrap:wrap}#pedidoTxt{white-space:pre-wrap;max-width:100%}@media(max-width:760px){.exp{grid-template-columns:1fr}.topo .wrap{gap:8px}.topo button{font-size:13px}.tab{font-size:14px}.hero .manchete .l{white-space:normal}} </style></head><body>
-<div class="topo"><div class="wrap"><span class="marca"><a class="logo" href="#top">Astra / 02</a> | <a class="inema" href="https://inema.club">INEMA.CLUB</a> - <a class="pro" href="https://inema.pro">PRO</a></span><nav class="menu"><a href="#passos">Cómo funciona</a><a href="#comecar">En la práctica</a></nav><span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="../es/">ES</a></span><button id="tema">Tema claro</button></div></div>
-<header class="hero" id="top"><div class="wrap"><div class="h-top"><h1><span class="marcao"><span class="nm">GPT-6.3 Astra</span> <span class="esp">Simulación</span></span>
-<span class="manchete"><span class="l">Recibes seis solicitudes.</span> <span class="l">Solo puedes atender cuatro.</span> <span class="l"><em>¿Dónde se atasca la cola?</em></span></span></h1><p class="lead">Cada esfera representa una solicitud. Intenta predecir cuántas seguirán esperando después de diez minutos.</p></div>
-<figure class="f2"><img src="../assets/banner-es.jpg" alt="GPT-6.3 Astra · Simulación" width="1400" height="788"></figure>
-<div class="h-bot"><div class="cta"><a class="btn" href="../../kit/">Abrir el kit en portugués ↗</a><a class="btn ghost" href="#comecar">Copiar la solicitud y empezar</a></div><ul class="fatos" id="pontos"><li>✓ Herramienta en portugués</li><li>✓ Sin registro</li><li>✓ Ejemplo verificable</li></ul></div>
-<figure class="f1"><img src="../assets/hero.jpg" alt="¿Dónde se atasca la cola?"></figure></div></header><main><section id="resumo"><div class="wrap"><div class="kicker">En una frase</div><h2>¿Dónde se atasca la cola?</h2><p>Una demostración visual inspirada en las posibilidades creativas de Astra. Cada esfera representa una solicitud. Cambia los datos de entrada, mira cómo crece la cola y comprueba tu predicción.</p></div></section>
+  .veredito.on{opacity:1}
+  .sobe{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;align-items:end;height:200px;border-bottom:2px solid var(--dash)}
+  .sobe i{font-style:normal;display:flex;justify-content:center;border-radius:5px 5px 0 0;background:repeating-linear-gradient(to top,var(--fill) 0 7px,transparent 7px 9px);position:relative}
+  .sobe i:nth-child(1){height:18px}.sobe i:nth-child(2){height:36px}.sobe i:nth-child(3){height:54px}.sobe i:nth-child(4){height:72px}.sobe i:nth-child(5){height:90px}.sobe i:nth-child(6){height:108px}.sobe i:nth-child(7){height:126px}.sobe i:nth-child(8){height:144px}.sobe i:nth-child(9){height:162px}.sobe i:nth-child(10){height:180px}
+  .sobe b{position:absolute;top:-18px;font:700 .78rem Sora,sans-serif}
+  .sobe i:last-child{background:repeating-linear-gradient(to top,var(--bad) 0 7px,transparent 7px 9px)}
+  .vagas{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+  .vagas i{aspect-ratio:1/1.35;border-radius:8px;background:var(--ok)}
+  .vagas .vz{background:transparent;border:2px dashed var(--dash)}
+  .conta2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .conta2 s,.conta2 b{display:block;text-align:center;border-radius:10px;padding:12px 6px;font:800 1.1rem Sora,sans-serif;background:var(--card);border:1px solid var(--bad);color:var(--bad)}
+  .conta2 b{border-color:var(--ok);color:var(--ok)}
+  .zero{display:block;width:100%;height:auto}.zero text{font:700 14px Sora,sans-serif;fill:var(--mut)}
+  .zero path{fill:none;stroke-width:5;stroke-linecap:round}.zero .ex0{stroke:var(--line);stroke-width:2}
+  .zero .ruim{stroke:var(--bad);stroke-dasharray:2 11}.zero .t-ruim{fill:var(--bad)}.zero .bom0{stroke:var(--ok)}.zero .t-bom{fill:var(--ok)}
+  .numero b{font-size:1.9rem}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">📦 ¿Por qué crece la fila?</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones"><a href="#jeitos">Las 3 pruebas</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="nm">¿Por qué crece la fila?</span> <span class="esp">Simulación de la serie GPT-6.3 Astra</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">Llegan 6 y atiendes a 4.</span> <span class="l">20 en fila en 10 minutos.</span> <span class="l"><em>Míralo antes de que pase.</em></span></span>
+    </h1>
+    <p class="lead">Dos pedidos más por minuto parecen poca cosa hasta que se forma una fila en la puerta. Aquí cambias los números y ves cuántos pedidos quedan en fila. Luego copias una instrucción para que tu IA simule tu fila. Con tres pruebas puedes ver si sus cuentas cuadran.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-es.jpg" alt="¿Por qué crece la fila? Llegan 6, salen 4: 20 quedan en fila en 10 minutos" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
+      <a class="btn ghost" href="../../kit/">Abrir la simulación (en portugués)</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Material gratis, sin registrarte ni programar.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>La simulación se abre en el navegador. Para simular tu fila, usa la IA que ya tienes, como ChatGPT o Claude.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Si atiendes 6 por minuto en vez de 4, la fila queda en cero.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="Fila de cajas de envío en una cinta transportadora, con las del fondo en rojo" width="1100" height="733"></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">En una frase</p>
+  <p class="frase"><strong>Quieres saber cuántas personas tendrán que esperar antes de abrir la puerta.</strong> Este material gratuito muestra cómo crece una fila de pedidos minuto a minuto y trae tres cosas:</p>
+  <ul class="tres-j">
+    <li><b>la simulación</b>: eliges cuántos pedidos llegan y cuántos se atienden, y ves cuántos quedan en la fila;</li>
+    <li><b>las 3 pruebas del cálculo</b>: detectan si la simulación inventa pedidos;</li>
+    <li><b>la instrucción lista para usar</b>: tu IA hace el mismo cálculo con los números de tu negocio.</li>
+  </ul>
+  <p class="mut">Es la parte 2 de nuestra serie sobre GPT-6.3 Astra, la IA de OpenAI que también crea animaciones. Una animación generada por IA puede verse bien y fallar en el cálculo. Por eso hacemos las tres pruebas. En nuestro cálculo, llega la misma cantidad de pedidos cada minuto. En la vida real, esa cantidad varía más.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+  <p class="kicker">Para quién</p>
+  <h2>Es para ti si…</h2>
+  <div class="publicos">
+    <article class="pub"><img class="quem-img" src="../assets/quem-balcao.jpg" alt="Dueña de una panadería en el mostrador, con pedidos en fila frente a ella" loading="lazy" width="760" height="507">
+      <h3>Atiendes en el mostrador o haces entregas</h3>
+      <p>En hora pico, la fila se forma de golpe. Quieres saber si necesitas una persona más o dos.</p>
+      <p class="usa">Usa: <b>la simulación</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-atende.jpg" alt="Agente de soporte con audífonos, junto a una pila de tarjetas" loading="lazy" width="760" height="507">
+      <h3>Respondes mensajes de clientes</h3>
+      <p>Llegan más mensajes de los que puedes responder. Quieres mostrarle a tu jefe una cifra que refleje el atraso.</p>
+      <p class="usa">Usa: <b>la instrucción lista para usar</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-aula.jpg" alt="Profesor sostiene dos esferas frente a una fila de esferas" loading="lazy" width="760" height="507">
+      <h3>Das clases y quieres que el grupo prediga qué pasará</h3>
+      <p>Pídele al grupo que diga qué cree que va a pasar antes de presionar el botón. Si se equivoca, parte de ese error para explicar el resultado.</p>
+      <p class="usa">Usa: <b>las 3 pruebas del cálculo</b></p></article>
+  </div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+  <figure class="largo topo-sec"><img src="../assets/banner-grade-es.jpg" alt="Pedidos que llegan, pedidos atendidos, pedidos en espera, falta personal, sobra personal, la cuenta cuadra" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">Cómo funciona</p>
+  <h2>De la predicción al cálculo en 3 pasos</h2>
+  <p class="sub">Haz tu predicción antes de ver el resultado. Así descubres qué pasa realmente con la fila.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>Indica cuántos pedidos llegan y cuántos atiendes</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Elige dos números por minuto. En el ejemplo, llegan 6 pedidos y se atienden 4.</p></div>
+      <p class="porque"><span>Por qué</span>La fila depende de la diferencia entre los dos números. Si miras solo uno, puedes equivocarte.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>Haz la cuenta de cada minuto</h3></header>
+      <div class="quem"><span class="tag prog">El programa</span><p>Suma los pedidos que llegaron, resta los atendidos y deja los demás en la fila para el siguiente minuto. Cada círculo amarillo representa un pedido en espera.</p></div>
+      <p class="porque"><span>Por qué</span>Los pedidos en espera pasan a la cuenta del siguiente minuto. Así se acumulan y la fila crece.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>Comprueba que la cuenta cuadre</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Suma los pedidos atendidos y los que quedaron en la fila. El total debe ser igual al número de pedidos que llegaron.</p></div>
+      <p class="porque"><span>Por qué</span>Hasta una animación bonita puede mostrar un resultado incorrecto. Con esta suma lo detectas enseguida.</p>
+    </article>
+  </div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+  <p class="kicker">Las 3 pruebas</p>
+  <h2>Tres pruebas para cualquier simulación de filas</h2>
+  <p class="sub">Usa las tres en nuestra simulación y en la que haga tu IA. Todas duran diez minutos.</p>
+  <div class="jeitos-l">
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="13" data-ms="450">
+        <div class="ctl"><span>6 llegan, 4 salen</span><button type="button" data-btn>Pausar</button></div>
+        <p class="lbl">Solicitudes en espera, minuto a minuto</p>
+        <div class="sobe"><i data-at="1"><b>2</b></i><i data-at="2"><b>4</b></i><i data-at="3"><b>6</b></i><i data-at="4"><b>8</b></i><i data-at="5"><b>10</b></i><i data-at="6"><b>12</b></i><i data-at="7"><b>14</b></i><i data-at="8"><b>16</b></i><i data-at="9"><b>18</b></i><i data-at="10"><b>20</b></i></div>
+        <p class="veredito s" data-at="11">20 en la fila. Se suman 2 cada minuto.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Prueba 1 · 6 y 4</p>
+        <h3>Faltan cupos</h3>
+        <p class="bom">La fila debe crecer al mismo ritmo.</p>
+        <p>En diez minutos llegan 60 solicitudes y se atienden 40. Quedan 20 en espera. Si nada cambia, en media hora serán 60. La fila sigue creciendo hasta que atiendas al menos 6 solicitudes por minuto.</p>
+        <p class="analogia"><b>Como en el día a día:</b> si dejas abierta la llave y el desagüe está medio tapado, el agua se desborda aunque no abras más la llave.</p>
+        <ul class="chips"><li>60 llegaron</li><li>40 atendidas</li><li>20 en la fila</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="9">
+        <div class="ctl"><span>6 llegan, hay 8 cupos</span><button type="button" data-btn>Pausar</button></div>
+        <p class="lbl">Un minuto de atención</p>
+        <div class="vagas"><i data-at="1"></i><i data-at="1"></i><i data-at="2"></i><i data-at="2"></i><i data-at="3"></i><i data-at="3"></i><i class="vz"></i><i class="vz"></i></div>
+        <p class="lbl">¿Cuántas solicitudes se atendieron en diez minutos?</p>
+        <div class="conta2"><s data-at="5">8 × 10 = 80</s><b data-at="7">6 × 10 = 60</b></div>
+        <p class="veredito k" data-at="8">✓ Solo llegaron 60 solicitudes.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Prueba 2 · 6 y 8</p>
+        <h3>Sobran cupos</h3>
+        <p class="bom">Aquí muchas simulaciones cuentan solicitudes que nunca llegaron.</p>
+        <p>Con 8 cupos y 6 solicitudes, quedan dos cupos libres cada minuto. Si multiplicas 8 por 10, obtienes 80 solicitudes atendidas. Solo llegaron 60. Las otras 20 nunca existieron. El resultado correcto es 60 atendidas y cero en la fila.</p>
+        <p class="analogia"><b>Como en el día a día:</b> si suben 30 personas a un autobús de 40 asientos, el autobús lleva 30 pasajeros.</p>
+        <ul class="chips"><li>60 llegaron</li><li>60 atendidas</li><li>0 en la fila</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="8">
+        <div class="ctl"><span>0 llegan, hay 12 cupos</span><button type="button" data-btn>Pausar</button></div>
+        <svg class="zero" viewBox="0 0 360 190" role="img" aria-label="La fila se queda en cero. La línea que baja hasta menos 120 es incorrecta.">
+          <path class="ex0" d="M40 50H350"/><text x="8" y="55">0</text><text x="0" y="172">−120</text>
+          <path data-at="2" class="ruim" d="M40 50L340 166"/><text data-at="3" class="t-ruim" x="196" y="158" text-anchor="end">fila negativa ✗</text>
+          <path data-at="5" class="bom0" d="M40 50H340"/><text data-at="5" class="t-bom" x="340" y="34" text-anchor="end">fila en cero ✓</text>
+        </svg>
+        <p class="veredito k" data-at="6">Si no llega nadie, nadie espera.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Prueba 3 · 0 y 12</p>
+        <h3>No llegó nadie</h3>
+        <p class="bom">La fila nunca puede bajar de cero.</p>
+        <p>Esta prueba parece sencilla y detecta un error común. Si restas 12 por minuto aunque no llegue ninguna solicitud, terminas en menos 120. Así, la simulación «guarda» cupos y calcula mal la fila del siguiente turno.</p>
+        <p class="analogia"><b>Como en el día a día:</b> si la caja está vacía a las 7 de la mañana, eso no ayuda a atender antes a los clientes del mediodía.</p>
+        <ul class="chips"><li>0 llegaron</li><li>0 atendidas</li><li>0 en la fila</li></ul>
+      </div>
+    </article>
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th>En 10 minutos</th><th>Prueba 1: 6 y 4</th><th>Prueba 2: 6 y 8</th><th>Prueba 3: 0 y 12</th></tr></thead>
+    <tbody>
+      <tr><th>Llegaron</th><td>60</td><td>60</td><td>0</td></tr>
+      <tr><th>Atendidas</th><td>40</td><td>60</td><td>0</td></tr>
+      <tr><th>En la fila</th><td>20</td><td>0</td><td>0</td></tr>
+      <tr><th>¿Cuadra la cuenta?</th><td>40 + 20 = 60 ✓</td><td>60 + 0 = 60 ✓</td><td>0 + 0 = 0 ✓</td></tr>
+      <tr><th>Error que detecta</th><td>solicitudes en espera que desaparecen</td><td>solicitud inventada</td><td>fila negativa</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Preguntas importantes</p>
+  <h2>Dos preguntas antes de decidir si usar la simulación</h2>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>1</span>¿Entonces basta con poner a más gente a atender?</h3>
+  <p class="sub">Hasta que ya no quede nadie en la fila. A partir de ahí, el personal extra se queda sin atender.</p>
+  <div class="duas">
+    <figure class="q-img"><img src="../assets/questao-sobra.jpg" alt="Mesa de atención con dos sillas vacías en el centro" loading="lazy" width="1000" height="667"></figure>
+    <div class="bloco">
+      <h3>En el ejemplo de los 6 pedidos por minuto</h3>
+      <ul class="lista sim">
+        <li><div><strong>Si atiendes 5 pedidos por minuto, la fila sigue creciendo.</strong><span>Después de diez minutos, hay 10 personas esperando.</span></div></li>
+        <li><div><strong>Con 6, no queda nadie en la fila.</strong><span>No hay margen. Cualquier retraso hace que se forme una fila.</span></div></li>
+        <li><div><strong>Con 8, hay margen para 2 pedidos más por minuto.</strong><span>Puede ser un desperdicio o el margen que necesitas en hora pico.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Como en el día a día:</b> a las 18 h, abrir la tercera caja del supermercado resuelve el problema. A las 15 h, esa caja queda sin clientes.</p>
+  </div>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>2</span>¿Mi fila será igual a la de la simulación?</h3>
+  <p class="sub">No. En la vida real, las personas llegan en grupo, cada una tarda un tiempo distinto y algunas se cansan de esperar.</p>
+  <div class="duas">
+    <figure class="q-img"><img src="../assets/questao-vida.jpg" alt="Personas que llegan juntas a una puerta estrecha" loading="lazy" width="1000" height="667"></figure>
+    <div class="bloco">
+      <h3>Lo que este cálculo deja fuera</h3>
+      <ul class="lista sim">
+        <li><div><strong>La hora pico.</strong><span>Aquí llegan 6 personas cada minuto. A tu negocio pueden llegar 20 de golpe.</span></div></li>
+        <li><div><strong>El pedido que tarda más.</strong><span>Aquí todos los pedidos cuentan por igual. En la vida real, uno puede retrasar a los demás.</span></div></li>
+        <li><div><strong>Quienes se van.</strong><span>En la simulación, nadie se cansa de esperar.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Como en el día a día:</b> un mapa te muestra la ruta y te ayuda a salir en la dirección correcta, aunque no te diga cuánto tráfico hay.</p>
+  </div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Antes de instalar</p>
+  <h2>Qué necesitas y qué no promete el kit</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>Qué necesitas</h3>
+      <ul class="lista sim">
+        <li><div><strong>Para simular: un navegador.</strong><span>Funciona en el celular, sin cuenta ni clave de un servicio de pago.</span></div></li>
+        <li><div><strong>Para tu fila: una IA conversacional.</strong><span>Puede ser ChatGPT, Claude u otra que ya uses.</span></div></li>
+        <li><div><strong>Dos cifras de tu negocio.</strong><span>Cuántas personas llegan y cuántas atiendes en el mismo lapso. Haz el conteo durante unos diez minutos en la hora de mayor demanda.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>Qué no promete el kit</h3>
+      <ul class="lista">
+        <li><div><strong>Predecir cómo será tu sábado.</strong><span>Te muestra si la fila tiende a crecer o a reducirse, sin dar una cifra exacta.</span></div></li>
+        <li><div><strong>Conectarse a tu sistema.</strong><span>Ingresas las cifras a mano. El kit no lee datos de tu caja.</span></div></li>
+        <li><div><strong>Aceptar cualquier cantidad.</strong><span>La simulación admite de 0 a 12 personas por minuto. Si son más, usa la instrucción con tu IA.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">En la práctica</p>
+  <h2>Simula tu fila hoy</h2>
+  <ol class="tres">
+    <li><p><a href="../../kit/">Abre la simulación</a>, ingresa 6 y 4 y adivina el resultado antes de presionar el botón. Luego prueba con 6 y 8.</p></li>
+    <li><p>En tu hora de mayor demanda, cuando ya haya gente esperando, cuenta durante diez minutos cuántas personas llegan y cuántas atiendes. Divide cada número por 10 para usarlo en la simulación. ¿Te dio un decimal? Usa la instrucción de abajo.</p></li>
+    <li><p>Pega la instrucción de abajo en la IA que ya usas y responde sus preguntas. <strong>Confía en la respuesta solo si los tres resultados coinciden con los esperados.</strong></p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>El texto es para la IA. Solo tienes que copiarlo.</p>
+      <button class="btn" id="copiar" type="button"><span id="copiarTxt">Copiar la instrucción</span></button>
+    </div>
+<pre id="pedidoTxt">Quiero simular la fila de mi servicio y saber si el cálculo es correcto.
+
+1. Pregúntame cuántos pedidos o personas llegan, cuántos puedo atender en ese mismo período y cuánto dura el momento de mayor demanda. Espera mi respuesta.
+2. Antes de usar mis números, haz tres pruebas de diez minutos y muestra el resultado de cada una:
+   a) llegan 6 y atiendo 4 por minuto: 40 atendidos y 20 en la fila;
+   b) llegan 6 y atiendo hasta 8 por minuto: 60 atendidos y 0 en la fila;
+   c) llegan 0 y atiendo hasta 12 por minuto: 0 atendidos y 0 en la fila.
+   Si algún resultado es distinto, corrige el cálculo antes de seguir.
+3. Haz una tabla de mi fila. Para cada período, muestra cuántos llegaron, cuántos fueron atendidos y cuántos quedaron esperando. Quienes sigan en la fila pasan al período siguiente.
+4. Al final, comprueba que la suma de los atendidos y los que siguen en la fila sea igual al total de llegadas. Muestra la suma.
+5. Dime cuántos necesito atender para que la fila deje de crecer y cuántas personas del equipo quedarían sin atender a nadie si agrego más personal.
+6. Termina indicando qué queda fuera del cálculo, como las personas que llegan en grupo o se van antes de que las atiendan.
+Escribe con palabras sencillas.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  <div class="cartoes3">
+    <div class="bloco"><h3>¿Solo quieres ver cómo funciona sin instalar nada?</h3><p class="mut"><a href="../../kit/">Abre la simulación en el navegador</a> (en portugués). Los números 6 y 4 ya están ingresados.</p></div>
+    <div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador. La simulación está en el repositorio <a href="https://github.com/inematds/astra63-criatividade" target="_blank" rel="noopener">github.com/inematds/astra63-criatividade</a>.</p></div>
+    <div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/inematds/astra63-criatividade/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armar la simulación desde cero, consulta el <a href="https://github.com/inematds/astra63-criatividade/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+  </div>
+</div></div></section>
+
 <!-- VIDEO: explicavideo astra63-criatividade -->
-<section id="quem"><div class="wrap"><div class="kicker">A quién va dirigido</div><div class="boxgrid"><article class="tile"><h3>Quienes reciben pedidos</h3><p>Observa cuándo aumenta la cantidad de tareas pendientes.</p></article><article class="tile"><h3>Quienes dan clase</h3><p>Pide al alumno que prediga cuántos pedidos quedarán pendientes antes de simular.</p></article><article class="tile"><h3>Quienes programan</h3><p>Prueba el valor límite de cero y los casos en que sobra capacidad.</p></article></div></div></section>
-<section id="passos"><div class="wrap"><div class="kicker">Cómo funciona</div><img class="full" src="../assets/banner-grade-es.jpg" alt="Simulación" loading="lazy"><div class="boxgrid"><article class="tile"><h3>01 · Haz una predicción</h3><p>Con seis entradas y cuatro salidas por minuto, quedan dos pendientes por ronda. En diez rondas, la cola llega a veinte.</p></article><article class="tile"><h3>02 · Mira el resultado en el kit</h3><p>Prueba con 6 y 4. Luego prueba con 0 y 12. Ninguna cola puede tener un tamaño negativo.</p></article><article class="tile"><h3>03 · Comprueba el límite</h3><p>La cámara gira alrededor de una fila de esferas en tres dimensiones. Usa el control para cambiar el ángulo. La simulación representa la conservación del total de solicitudes procesadas por lotes, sin gravedad, colisiones ni tiempos de atención aleatorios.</p></article></div></div></section>
-<section id="cenarios"><div class="wrap"><div class="kicker">Dos escenarios</div><article class="exp"><svg viewBox="0 0 400 160" role="img" aria-label="Completados / En espera · 10 min"><text class="chart" style="font-size:17px" x="22" y="34">Completados / En espera · 10 min</text><rect x="22" y="60" height="15" width="270" fill="#343840"/><rect class="bar" data-max="180.0" x="22" y="60" height="15" width="0" fill="#51c9c2"/><text class="chart" style="font-size:16px" x="300" y="73">40</text><rect x="22" y="108" height="15" width="270" fill="#343840"/><rect class="bar" data-max="90.0" x="22" y="108" height="15" width="0" fill="#facc15"/><text class="chart" style="font-size:16px" x="300" y="121">20</text></svg><div><h3>Predice cuánto se acumula</h3><p>Con seis entradas y cuatro salidas por minuto, quedan dos pendientes por ronda. En diez rondas, la cola llega a veinte.</p></div></article><article class="exp"><svg viewBox="0 0 400 160" role="img" aria-label="Completados / En espera · 10 min"><text class="chart" style="font-size:17px" x="22" y="34">Completados / En espera · 10 min</text><rect x="22" y="60" height="15" width="270" fill="#343840"/><rect class="bar" data-max="270.0" x="22" y="60" height="15" width="0" fill="#51c9c2"/><text class="chart" style="font-size:16px" x="300" y="73">60</text><rect x="22" y="108" height="15" width="270" fill="#343840"/><rect class="bar" data-max="0.0" x="22" y="108" height="15" width="0" fill="#facc15"/><text class="chart" style="font-size:16px" x="300" y="121">0</text></svg><div><h3>Cambia una variable</h3><p>Mantén las seis entradas. Aumenta la capacidad a ocho. Los dos cupos libres no se convierten en solicitudes atendidas.</p></div></article><button class="btn ghost" id="pause">Pausar</button><table class="tab"><thead><tr><th>Escenario</th><th>Resultado</th><th>Interpretación</th></tr></thead><tbody><tr><td>6 llegan · 4 cupos</td><td>40 atendidas</td><td>20 en cola</td></tr><tr><td>6 llegan · 8 cupos</td><td>60 atendidas</td><td>0 en cola</td></tr></tbody></table></div></section>
-<section id="importantes"><div class="wrap"><div class="kicker">Preguntas importantes</div><h2>¿Las esferas simulan la física real?</h2><p>La cámara gira alrededor de una fila de esferas en tres dimensiones. Usa el control para cambiar el ángulo. La simulación representa la conservación del total de solicitudes procesadas por lotes, sin gravedad, colisiones ni tiempos de atención aleatorios.</p><p>En clase, pide una predicción antes de mostrar el resultado. Para comprobar lo aprendido, cambia los números y pide que hagan el cálculo sin la animación.</p></div></section>
-<section id="precisa"><div class="wrap"><div class="kicker">Antes de instalar</div><div class="boxgrid"><article class="tile"><h3>Qué necesitas</h3><p>Un navegador actualizado. El ejemplo funciona localmente y no pide una clave de API.</p></article><article class="tile"><h3>Qué no garantiza el kit</h3><p>Los resultados dependen de la tarea y de los datos de entrada. La demostración no ejecuta el modelo en directo.</p></article></div></div></section>
-<section id="comecar"><div class="wrap"><div class="kicker">En la práctica</div><p>Prueba con 6 y 4. Luego prueba con 0 y 12. Ninguna cola puede tener un tamaño negativo.</p><pre id="pedidoTxt">Simula diez minutos. Llegan seis pedidos por minuto y la capacidad es de cuatro. Repite la simulación con ocho plazas. Muestra los pedidos recibidos, los atendidos y los pendientes en cada minuto, y comprueba que todos queden contabilizados.</pre><button class="btn" id="copiar">Copiar</button><div class="boxgrid"><article class="tile"><h3>¿Solo quieres entenderlo?</h3><p><a href="../../kit/">Abrir el kit en portugués</a></p></article><article class="tile"><h3>¿Dónde descargarlo?</h3><p><a href="https://github.com/inematds/astra63-criatividade">Código y archivos ↗</a></p></article><article class="tile"><h3>¿Es técnico?</h3><p><a href="../../PLAYBOOK.es.md">Construir desde cero</a></p></article></div></div></section>
-<section id="prova"><div class="wrap"><div class="kicker">Resultado · 12/12/2026</div><h2>6 llegan · 4 cupos · 40 atendidas · 20 en cola</h2><p>6 llegan · 8 cupos · 60 atendidas · 0 en cola</p><a href="../../kit/">Comprueba el resultado esperado ↗</a></div></section><section id="perguntas"><div class="wrap"><div class="kicker">Preguntas</div><details><summary>¿Cómo reproducirlo?</summary><p>Prueba con 6 y 4. Luego prueba con 0 y 12. Ninguna cola puede tener un tamaño negativo.</p></details><details><summary>Fuente de los datos</summary><p>Una demostración visual inspirada en las posibilidades creativas de Astra. Cada esfera representa una solicitud. Cambia los datos de entrada, mira cómo crece la cola y comprueba tu predicción.</p><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI · GPT-6.3 Astra</a></details></div></section>
-<section id="serie"><div class="wrap"><div class="kicker">Serie completa</div><div class="boxgrid"><article class="tile"><h3><a href="https://inematds.github.io/gpt-astra6.3-geral/guia/es/">00 · Comparación ↗</a></h3><p>¿Cuánto cuesta acertar?</p><details><summary>Solicitud para el agente</summary><p>Compara cuatro modelos en la misma tarea. Indica la evaluación, el costo, la unidad, la diferencia de puntuación y una situación en la que cambiaría tu recomendación.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-produtividade/guia/es/">01 · Auditoría ↗</a></h3><p>¿Qué horario es el correcto?</p><details><summary>Solicitud para el agente</summary><p>Lee los tres avisos ficticios. Normaliza los horarios, compara los enlaces con la página oficial y enumera solo los conflictos comprobados. No envíes ni modifiques mensajes.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-criatividade/guia/es/">02 · Simulación ↗</a></h3><p>¿Dónde se atasca la cola?</p><details><summary>Solicitud para el agente</summary><p>Simula diez minutos. Llegan seis pedidos por minuto y la capacidad es de cuatro. Repite la simulación con ocho plazas. Muestra los pedidos recibidos, los atendidos y los pendientes en cada minuto, y comprueba que todos queden contabilizados.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-persistencia/guia/es/">03 · Persistencia ↗</a></h3><p>¿Cuánto vale esperar?</p><details><summary>Solicitud para el agente</summary><p>Compara dos ejecuciones con el mismo plazo y criterio. Registra el tiempo hasta el primer resultado válido, las correcciones, los datos de consumo disponibles y los errores restantes. No modifiques servicios.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-inema-lab/guia/es/">04 · Experimento INEMA ↗</a></h3><p>¿Qué detectó la IA?</p><details><summary>Solicitud para el agente</summary><p>Clasifica registros anonimizados en categorías definidas de antemano. Devuelve una clase por ID. No leas archivos externos, no ejecutes comandos e indica qué requiere confirmación.</p></details></article></div></div></section></main><footer><div class="wrap"><a href="#top">Volver al inicio</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a> · INEMA.CLUB / 2026</div></footer>
+
+
+
+<section id="prova"><div class="wrap">
+  <p class="kicker">Medido</p>
+  <h2>Lo que comprobamos</h2>
+  <div class="numeros">
+    <div class="numero"><b>40 + 20</b><span>pedidos atendidos y en fila en la prueba con 6 y 4. Suman los 60 que llegaron.</span></div>
+    <div class="numero"><b>60 + 0</b><span>en la prueba con 6 y 8. No se inventó ningún pedido.</span></div>
+    <div class="numero"><b>0</b><span>pedidos en fila en la prueba con 0 y 12. La cantidad en fila nunca es negativa.</span></div>
+    <div class="numero"><b>20</b><span>fue el número que Astra leyó en la imagen de la fila, aunque nuestro texto decía 21.</span></div>
+  </div>
+  <p class="sub fonte">Los tres primeros resultados salen de la propia <a href="../../kit/">simulación</a>. El último corresponde a una sola prueba del 12 de diciembre de 2026, con el valor escrito en la imagen. Puedes verla en <a href="https://github.com/inematds/astra63-inema-lab/blob/main/EXPERIMENTOS.md" target="_blank" rel="noopener">las pruebas de ese día</a> (en portugués). Para conocer el modelo, consulta el <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">anuncio de OpenAI</a>.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Preguntas</p>
+  <h2>Preguntas antes de empezar</h2>
+  <div class="faq">
+    <details><summary>¿Necesito programar?</summary><p>No. La simulación se abre en el navegador. La instrucción es un texto que puedes pegar en tu IA.</p></details>
+    <details><summary>¿Cuesta algo?</summary><p>El material es gratis. Para simular tu fila con una IA, usa la que ya tienes.</p></details>
+    <details><summary>¿También sirve para mensajes, además de pedidos?</summary><p>Sirve para todo lo que llega y espera su turno: mensajes, consultas y reparaciones. Cambia «por minuto» a «por hora» o «por día». Usa el mismo período para las dos cifras.</p></details>
+    <details><summary>¿Para qué sirve «Girar a câmera»?</summary><p>Para ver la fila desde otro ángulo. El cálculo sigue igual.</p></details>
+    <details><summary>¿Y si mi IA se equivoca en una de las tres pruebas?</summary><p>Muéstrale qué cifra salió diferente y pídele que la corrija antes de usar tus propias cifras. Si vuelve a equivocarse, haz el cálculo en nuestra simulación.</p></details>
+  </div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+  <h2>¿Cuántas personas te esperan en la hora más complicada del día?</h2>
+  <p><a href="../../kit/">La simulación</a> es gratis y hay mucho más gratis en <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, directo en internet.</p>
+  <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
+  <p class="tresv"><span>De la misma serie:</span> <a href="https://inematds.github.io/gpt-astra6.3-geral/guia/es/">Comparación</a><a href="https://inematds.github.io/astra63-produtividade/guia/es/">Auditoría</a><a href="https://inematds.github.io/astra63-persistencia/guia/es/">Persistencia</a><a href="https://inematds.github.io/astra63-inema-lab/guia/es/">Teste das 22 falhas</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>¿Por qué crece la fila? · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/astra63-criatividade" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
 <script>
-const T=document.getElementById('tema'),P=document.getElementById('pause'),C=document.getElementById('copiar')
-function theme(v){document.body.classList.toggle('light',v);T.textContent=v?'Tema oscuro':'Tema claro';try{localStorage.setItem('astra-theme',v?'light':'dark')}catch{}}
-try{theme(localStorage.getItem('astra-theme')==='light')}catch{}
-T.onclick=()=>theme(!document.body.classList.contains('light'))
-C.onclick=async()=>{let t=document.getElementById('pedidoTxt');try{await navigator.clipboard.writeText(t.textContent);C.textContent='Copiado'}catch{getSelection().selectAllChildren(t);C.textContent='Selecciona el texto y cópialo'}}
-let start=performance.now(),active=!matchMedia('(prefers-reduced-motion: reduce)').matches
-function draw(now){const x=active?Math.min(1,(now-start)%5000/2700):1
-document.querySelectorAll('.bar').forEach(n=>n.setAttribute('width',x*n.dataset.max))
-document.querySelectorAll('.hand').forEach(n=>n.setAttribute('transform','rotate('+x*n.dataset.max+' 336 66)'))
-document.querySelectorAll('.moving').forEach(n=>n.setAttribute('cx',35+x*295))
-document.querySelectorAll('svg').forEach(s=>{let ds=s.querySelectorAll('.dot');ds.forEach((n,j)=>n.style.opacity=j<ds.length*x?1:.1)})
-if(active)requestAnimationFrame(draw)}
-P.onclick=()=>{active=!active;P.textContent=active?'Pausar':'Repetir';if(active){start=performance.now();requestAnimationFrame(draw)}}
-if(!active)P.textContent='Repetir';draw(start)
-</script></body></html>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema oscuro", "copiado": "Copiado", "avisoCopiado": "Instrucción copiada.", "selecione": "Selecciona el texto y copia", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='astra63-criatividade-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>
