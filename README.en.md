@@ -1,12 +1,12 @@
-# Why does the queue grow? · Simulate it before it happens
+# Why is the line growing? · Simulate it before it happens
 
-[![Why does the queue grow? With 6 arrivals and 4 served per minute, 20 are waiting after 10 minutes](guia/assets/banner-en.jpg)](https://inematds.github.io/astra63-criatividade/guia/en/)
+[![Why is the line growing? With 6 arrivals and 4 served per minute, 20 are waiting after 10 minutes](guia/assets/banner-en.jpg)](https://inematds.github.io/astra63-criatividade/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-A simple simulation for anyone who serves people, fills orders, or answers messages and wants to know how many will be left waiting. Choose how many arrive and how many can be served each minute, then watch the queue grow over ten minutes. You’ll also find three test cases to check the math and a ready-to-use prompt for simulating your own queue. All you need is a browser for the simulation and the AI tool you already use for your own queue. This is part of INEMA’s series on GPT-6.3 Astra, OpenAI’s AI model.
+A simple simulation for anyone who serves people, fills orders, or answers messages and wants to know how many will be left waiting. Choose how many arrive and how many can be served each minute, then watch the line grow over ten minutes. You’ll also find three test cases to check the math and a ready-to-use prompt for simulating your own line. All you need is a browser for the simulation and the AI tool you already use for your own line. This is part of INEMA’s series on GPT-6.3 Astra, OpenAI’s AI model.
 
 ## 📖 User guide
 
@@ -38,7 +38,7 @@ Use plain language.
 
 ## Limits
 
-- The same number arrives every minute. Real queues have surges, delays, and people who give up waiting.
+- The same number arrives every minute. Real lines have surges, delays, and people who give up waiting.
 - The simulation accepts arrival and service rates from 0 to 12 per minute and runs for ten minutes.
 - The 3D movement is purely visual and has no effect on the math.
 
@@ -58,7 +58,7 @@ Open http://127.0.0.1:8091/kit/
 
 | File | What it is |
 |---|---|
-| `kit/index.html` | The simulation, including arrivals, service, the queue, and camera controls (in Portuguese) |
+| `kit/index.html` | The simulation, including arrivals, service, the line, and camera controls (in Portuguese) |
 | `guia/` | This explanation in three languages |
 
 Run all three test cases and compare your results with the table.
@@ -72,9 +72,9 @@ Run all three test cases and compare your results with the table.
 ## The process from start to finish
 
 1. 🧠 Choose how many arrive and how many can be served · `kit/index.html`
-2. ⚙️ Update the queue each minute by adding arrivals and subtracting the number served, keeping the queue at zero or above · same page
+2. ⚙️ Update the line each minute by adding arrivals and subtracting the number served, keeping the line at zero or above · same page
 3. ⚙️ Check that the number served plus the number waiting equals the total number of arrivals · test table above
-4. 🤖 Simulate your own queue with your AI tool · prompt above
+4. 🤖 Simulate your own line with your AI tool · prompt above
 5. 🧠 Count what happens during your actual peak period and compare
 
 [Build it from scratch with the PLAYBOOK](PLAYBOOK.en.md) · [Read OpenAI’s announcement about the model](https://openai.com/index/introducing-gpt-6-3-astra/)

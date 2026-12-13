@@ -399,42 +399,42 @@
     <article class="jeito-l">
       <div class="scan" data-cena="13" data-ms="450">
         <div class="ctl"><span>6 llegan, 4 salen</span><button type="button" data-btn>Pausar</button></div>
-        <p class="lbl">Solicitudes en espera, minuto a minuto</p>
+        <p class="lbl">Pedidos en espera, minuto a minuto</p>
         <div class="sobe"><i data-at="1"><b>2</b></i><i data-at="2"><b>4</b></i><i data-at="3"><b>6</b></i><i data-at="4"><b>8</b></i><i data-at="5"><b>10</b></i><i data-at="6"><b>12</b></i><i data-at="7"><b>14</b></i><i data-at="8"><b>16</b></i><i data-at="9"><b>18</b></i><i data-at="10"><b>20</b></i></div>
         <p class="veredito s" data-at="11">20 en la fila. Se suman 2 cada minuto.</p>
       </div>
       <div class="jl-txt">
         <p class="num">Prueba 1 · 6 y 4</p>
-        <h3>Faltan cupos</h3>
+        <h3>Falta capacidad de atención</h3>
         <p class="bom">La fila debe crecer al mismo ritmo.</p>
-        <p>En diez minutos llegan 60 solicitudes y se atienden 40. Quedan 20 en espera. Si nada cambia, en media hora serán 60. La fila sigue creciendo hasta que atiendas al menos 6 solicitudes por minuto.</p>
+        <p>En diez minutos llegan 60 pedidos y se atienden 40. Quedan 20 en espera. Si nada cambia, en media hora serán 60. La fila sigue creciendo hasta que atiendas al menos 6 pedidos por minuto.</p>
         <p class="analogia"><b>Como en el día a día:</b> si dejas abierta la llave y el desagüe está medio tapado, el agua se desborda aunque no abras más la llave.</p>
-        <ul class="chips"><li>60 llegaron</li><li>40 atendidas</li><li>20 en la fila</li></ul>
+        <ul class="chips"><li>60 llegaron</li><li>40 atendidos</li><li>20 en la fila</li></ul>
       </div>
     </article>
 
     <article class="jeito-l">
       <div class="scan" data-cena="9">
-        <div class="ctl"><span>6 llegan, hay 8 cupos</span><button type="button" data-btn>Pausar</button></div>
+        <div class="ctl"><span>6 llegan, hay 8 lugares</span><button type="button" data-btn>Pausar</button></div>
         <p class="lbl">Un minuto de atención</p>
         <div class="vagas"><i data-at="1"></i><i data-at="1"></i><i data-at="2"></i><i data-at="2"></i><i data-at="3"></i><i data-at="3"></i><i class="vz"></i><i class="vz"></i></div>
-        <p class="lbl">¿Cuántas solicitudes se atendieron en diez minutos?</p>
+        <p class="lbl">¿Cuántos pedidos se atendieron en diez minutos?</p>
         <div class="conta2"><s data-at="5">8 × 10 = 80</s><b data-at="7">6 × 10 = 60</b></div>
-        <p class="veredito k" data-at="8">✓ Solo llegaron 60 solicitudes.</p>
+        <p class="veredito k" data-at="8">✓ Solo llegaron 60 pedidos.</p>
       </div>
       <div class="jl-txt">
         <p class="num">Prueba 2 · 6 y 8</p>
-        <h3>Sobran cupos</h3>
-        <p class="bom">Aquí muchas simulaciones cuentan solicitudes que nunca llegaron.</p>
-        <p>Con 8 cupos y 6 solicitudes, quedan dos cupos libres cada minuto. Si multiplicas 8 por 10, obtienes 80 solicitudes atendidas. Solo llegaron 60. Las otras 20 nunca existieron. El resultado correcto es 60 atendidas y cero en la fila.</p>
+        <h3>Sobra capacidad de atención</h3>
+        <p class="bom">Aquí muchas simulaciones cuentan pedidos que nunca llegaron.</p>
+        <p>Con 8 lugares y 6 pedidos, quedan dos lugares libres cada minuto. Si multiplicas 8 por 10, obtienes 80 pedidos atendidos. Solo llegaron 60. Los otros 20 nunca existieron. El resultado correcto es 60 atendidos y cero en la fila.</p>
         <p class="analogia"><b>Como en el día a día:</b> si suben 30 personas a un autobús de 40 asientos, el autobús lleva 30 pasajeros.</p>
-        <ul class="chips"><li>60 llegaron</li><li>60 atendidas</li><li>0 en la fila</li></ul>
+        <ul class="chips"><li>60 llegaron</li><li>60 atendidos</li><li>0 en la fila</li></ul>
       </div>
     </article>
 
     <article class="jeito-l">
       <div class="scan" data-cena="8">
-        <div class="ctl"><span>0 llegan, hay 12 cupos</span><button type="button" data-btn>Pausar</button></div>
+        <div class="ctl"><span>0 llegan, hay 12 lugares</span><button type="button" data-btn>Pausar</button></div>
         <svg class="zero" viewBox="0 0 360 190" role="img" aria-label="La fila se queda en cero. La línea que baja hasta menos 120 es incorrecta.">
           <path class="ex0" d="M40 50H350"/><text x="8" y="55">0</text><text x="0" y="172">−120</text>
           <path data-at="2" class="ruim" d="M40 50L340 166"/><text data-at="3" class="t-ruim" x="196" y="158" text-anchor="end">fila negativa ✗</text>
@@ -446,9 +446,9 @@
         <p class="num">Prueba 3 · 0 y 12</p>
         <h3>No llegó nadie</h3>
         <p class="bom">La fila nunca puede bajar de cero.</p>
-        <p>Esta prueba parece sencilla y detecta un error común. Si restas 12 por minuto aunque no llegue ninguna solicitud, terminas en menos 120. Así, la simulación «guarda» cupos y calcula mal la fila del siguiente turno.</p>
+        <p>Esta prueba parece sencilla y detecta un error común. Si restas 12 por minuto aunque no llegue ningún pedido, terminas en menos 120. Así, la simulación «guarda» atenciones y calcula mal la fila del siguiente turno.</p>
         <p class="analogia"><b>Como en el día a día:</b> si la caja está vacía a las 7 de la mañana, eso no ayuda a atender antes a los clientes del mediodía.</p>
-        <ul class="chips"><li>0 llegaron</li><li>0 atendidas</li><li>0 en la fila</li></ul>
+        <ul class="chips"><li>0 llegaron</li><li>0 atendidos</li><li>0 en la fila</li></ul>
       </div>
     </article>
   </div>
@@ -461,7 +461,7 @@
       <tr><th>Atendidas</th><td>40</td><td>60</td><td>0</td></tr>
       <tr><th>En la fila</th><td>20</td><td>0</td><td>0</td></tr>
       <tr><th>¿Cuadra la cuenta?</th><td>40 + 20 = 60 ✓</td><td>60 + 0 = 60 ✓</td><td>0 + 0 = 0 ✓</td></tr>
-      <tr><th>Error que detecta</th><td>solicitudes en espera que desaparecen</td><td>solicitud inventada</td><td>fila negativa</td></tr>
+      <tr><th>Error que detecta</th><td>pedidos en espera que desaparecen</td><td>pedido inventado</td><td>fila negativa</td></tr>
     </tbody>
   </table>
   </div>
@@ -469,17 +469,17 @@
 
 <section id="importantes"><div class="wrap">
   <p class="kicker">Preguntas importantes</p>
-  <h2>Dos preguntas antes de decidir si usar la simulación</h2>
+  <h2>Dos preguntas antes de decidir con base en la simulación</h2>
 
   <div class="questao">
   <h3 class="q-tit"><span>1</span>¿Entonces basta con poner a más gente a atender?</h3>
-  <p class="sub">Hasta que ya no quede nadie en la fila. A partir de ahí, el personal extra se queda sin atender.</p>
+  <p class="sub">Hasta que ya no quede nadie en la fila. A partir de ahí, el personal extra se queda sin nada que hacer.</p>
   <div class="duas">
     <figure class="q-img"><img src="../assets/questao-sobra.jpg" alt="Mesa de atención con dos sillas vacías en el centro" loading="lazy" width="1000" height="667"></figure>
     <div class="bloco">
       <h3>En el ejemplo de los 6 pedidos por minuto</h3>
       <ul class="lista sim">
-        <li><div><strong>Si atiendes 5 pedidos por minuto, la fila sigue creciendo.</strong><span>Después de diez minutos, hay 10 personas esperando.</span></div></li>
+        <li><div><strong>Si atiendes 5 pedidos por minuto, la fila sigue creciendo.</strong><span>Después de diez minutos, hay 10 pedidos en espera.</span></div></li>
         <li><div><strong>Con 6, no queda nadie en la fila.</strong><span>No hay margen. Cualquier retraso hace que se forme una fila.</span></div></li>
         <li><div><strong>Con 8, hay margen para 2 pedidos más por minuto.</strong><span>Puede ser un desperdicio o el margen que necesitas en hora pico.</span></div></li>
       </ul>
@@ -490,7 +490,7 @@
 
   <div class="questao">
   <h3 class="q-tit"><span>2</span>¿Mi fila será igual a la de la simulación?</h3>
-  <p class="sub">No. En la vida real, las personas llegan en grupo, cada una tarda un tiempo distinto y algunas se cansan de esperar.</p>
+  <p class="sub">No. En la vida real, las personas llegan en grupo, cada una tarda un tiempo distinto y algunas se van sin esperar.</p>
   <div class="duas">
     <figure class="q-img"><img src="../assets/questao-vida.jpg" alt="Personas que llegan juntas a una puerta estrecha" loading="lazy" width="1000" height="667"></figure>
     <div class="bloco">
@@ -596,7 +596,7 @@ Escribe con palabras sencillas.</pre>
   <h2>¿Cuántas personas te esperan en la hora más complicada del día?</h2>
   <p><a href="../../kit/">La simulación</a> es gratis y hay mucho más gratis en <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, directo en internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
-  <p class="tresv"><span>De la misma serie:</span> <a href="https://inematds.github.io/gpt-astra6.3-geral/guia/es/">Comparación</a><a href="https://inematds.github.io/astra63-produtividade/guia/es/">Auditoría</a><a href="https://inematds.github.io/astra63-persistencia/guia/es/">Persistencia</a><a href="https://inematds.github.io/astra63-inema-lab/guia/es/">Teste das 22 falhas</a></p>
+  <p class="tresv"><span>De la misma serie:</span> <a href="https://inematds.github.io/gpt-astra6.3-geral/guia/es/">Comparación</a><a href="https://inematds.github.io/astra63-produtividade/guia/es/">Auditoría</a><a href="https://inematds.github.io/astra63-persistencia/guia/es/">Persistencia</a><a href="https://inematds.github.io/astra63-inema-lab/guia/es/">Prueba de las 22 fallas</a></p>
 </div></section>
 
 </main>
