@@ -46,6 +46,21 @@ Use plain language.
 - The simulation accepts arrival and service rates from 0 to 12 per minute and runs for ten minutes.
 - The 3D movement is purely visual and has no effect on the math.
 
+## What’s in the kit
+
+This kit helps you see how many people or orders are still waiting and check that the numbers in your simulation add up. Here’s what you get:
+
+**The main pieces**
+
+- **[Waiting line simulation](kit/index.html)**: shows the line as dots over ten simulated minutes, using the rates you choose for how many orders come in and how many you handle, from 0 to 12 per minute.
+- **[Ready-to-use prompt for your AI](README.en.md)**: asks your AI to get your numbers, run three tests, and make a table showing how many are still in line at the end of each period.
+- **[The 3 tests for the math](guia/index.html)**: show the correct results for three cases so you can catch waiting orders that disappear, orders that never came in, or a line that drops below zero.
+
+**What else is included**
+
+- **[Playbook for building from scratch](PLAYBOOK.en.md)**: walks you through building the simulation in an empty folder, with the full code, a prompt for your AI, and the tests.
+- **[Short video with captions](videos/index.html)**: explains in 36 seconds, with Portuguese narration, why the line grows and how bad math can make up 20 orders.
+
 ---
 
 ## Technical setup

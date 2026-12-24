@@ -46,6 +46,21 @@ Escribe con palabras sencillas.
 - La simulación admite valores de 0 a 12 por minuto y dura diez minutos.
 - El movimiento en tres dimensiones es solo visual. No cambia el cálculo.
 
+## Qué incluye el kit
+
+Este kit te ayuda a ver cuántas personas o pedidos quedan en espera y a comprobar que la cuenta de la simulación cuadre. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Simulación de la fila](kit/index.html)**: muestra con círculos cómo cambia la fila durante diez minutos simulados. Tú eliges cuántos pedidos llegan y cuántos puedes atender por minuto, de 0 a 12.
+- **[Instrucción lista para usar con tu IA](README.es.md)**: le pide a tu IA que te pregunte tus números, haga tres pruebas y arme una tabla con cuántos pedidos quedan en la fila al final de cada minuto.
+- **[Las 3 pruebas del cálculo](guia/index.html)**: muestran el resultado correcto de tres casos para que detectes si desaparecen pedidos en espera, aparecen pedidos que nunca llegaron o la fila baja de cero.
+
+**Qué más incluye**
+
+- **[Playbook para construir la simulación desde cero](PLAYBOOK.es.md)**: te enseña a armar la simulación en una carpeta vacía, con el código completo, una instrucción para tu IA y las pruebas.
+- **[Video corto con subtítulos](videos/index.html)**: explica en 36 segundos, con narración en portugués, por qué crece la fila y cómo un cálculo puede inventar 20 pedidos.
+
 ---
 
 ## Instalación técnica

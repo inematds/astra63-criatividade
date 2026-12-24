@@ -44,6 +44,21 @@ Escreva em linguagem simples.
 - A simulação aceita de 0 a 12 por minuto e dura dez minutos.
 - O movimento em três dimensões é só visual. Ele não muda a conta.
 
+## O que vem no kit
+
+Este kit serve para você ver quantas pessoas ou pedidos ficam esperando no seu atendimento e conferir se a conta da simulação fecha. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Simulação da fila](kit/index.html)**: mostra a fila em bolinhas durante dez minutos simulados, com os números de chegada e atendimento que você escolhe, de 0 a 12.
+- **[Pedido pronto para a sua IA](README.md)**: pede à sua IA que pergunte os seus números, faça três testes e monte a tabela com quem ficou na fila ao fim de cada período.
+- **[Os 3 testes da conta](guia/index.html)**: mostram o resultado certo de três casos, para você achar sobra que some, pedido inventado ou fila negativa.
+
+**O que vem junto**
+
+- **[Playbook para construir do zero](PLAYBOOK.md)**: ensina a montar a simulação numa pasta vazia, com o código completo, um pedido para a IA e os testes.
+- **[Vídeo curto com legenda](videos/index.html)**: explica em 36 segundos, com fala em português, por que a fila cresce e como uma conta inventa 20 pedidos.
+
 ---
 
 ## Instalação técnica
