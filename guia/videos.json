@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "FXmv1zGYjtw",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Por que a fila cresce? Veja quantos vão esperar antes de abrir a porta",
+   "data": "2026-12-24",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "0DVOcV8gOzQ",
    "tipo": "short",
    "formato": "9:16",
