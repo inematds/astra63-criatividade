@@ -46,6 +46,13 @@ Escribe con palabras sencillas.
 - La simulación admite valores de 0 a 12 por minuto y dura diez minutos.
 - El movimiento en tres dimensiones es solo visual. No cambia el cálculo.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. La simulación se abre en el navegador, sin cuenta y sin cobro por uso. Para hacer el cálculo de tu fila, pegas la instrucción en la IA conversacional que ya usas, y eso cuenta en el límite de tu plan. Si el plan es de pago, revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Tu IA te pregunta tus números, hace las tres pruebas y arma la tabla de tu fila. Eso consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** La simulación corre completa en tu navegador: suma lo que sobra de cada minuto y dibuja la fila. No llama a ninguna IA y no consume nada.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a ver cuántas personas o pedidos quedan en espera y a comprobar que la cuenta de la simulación cuadre. Para eso, recibes lo siguiente:

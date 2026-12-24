@@ -46,6 +46,13 @@ Use plain language.
 - The simulation accepts arrival and service rates from 0 to 12 per minute and runs for ten minutes.
 - The 3D movement is purely visual and has no effect on the math.
 
+## How much it costs
+
+The guide and the kit are free. The simulation opens in your browser, with no account and no usage fees. To do the math for your line, you paste the prompt into the AI chatbot you already use, and that counts toward your plan's limit. If you're on a paid plan, check the price on the official website.
+
+- **🧠 AI:** Your AI asks for your numbers, runs the three tests, and builds the table for your line. This uses up your plan's limit.
+- **⚙️ Software, no AI:** The simulation runs entirely in your browser: it adds up what's left over each minute and draws the line. It doesn't call any AI and doesn't cost anything.
+
 ## What’s in the kit
 
 This kit helps you see how many people or orders are still waiting and check that the numbers in your simulation add up. Here’s what you get:

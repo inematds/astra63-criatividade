@@ -44,6 +44,13 @@ Escreva em linguagem simples.
 - A simulação aceita de 0 a 12 por minuto e dura dez minutos.
 - O movimento em três dimensões é só visual. Ele não muda a conta.
 
+## Quanto custa
+
+O guia e o kit são gratuitos. A simulação abre no navegador, sem conta e sem cobrança por uso. Para montar a conta da sua fila, você cola o pedido na IA de conversa que já usa, e isso conta no limite do seu plano. Se o plano for pago, confira o preço no site oficial.
+
+- **🧠 IA:** Sua IA pergunta os seus números, faz os três testes e monta a tabela da sua fila. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** A simulação roda inteira no seu navegador: soma a sobra de cada minuto e desenha a fila. Não chama IA e não gasta nada.
+
 ## O que vem no kit
 
 Este kit serve para você ver quantas pessoas ou pedidos ficam esperando no seu atendimento e conferir se a conta da simulação fecha. Para isso, você recebe:
